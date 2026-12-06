@@ -36,7 +36,6 @@ I am an **AI Engineer** and full-stack builder based in **Ho Chi Minh City, Viet
 | `03` | [**erp-system**](https://github.com/dbqui1706/erp-system) | `Backend & ERP` | Modular enterprise resource planning backend architecture (`Java`, `SQL`) |
 | `04` | [**bitmill**](https://github.com/dbqui1706/bitmill) | `Systems & Go` | High-performance Go backend service and systems engineering (`Golang`) |
 | `05` | [**iberlef26-hisemotions**](https://github.com/dbqui1706/iberlef26-hisemotions) | `NLP Research` | Transformer modeling and emotion/sentiment classification experiments (`Python`, `PyTorch`) |
-| `06` | [**portfolio**](https://github.com/dbqui1706/portfolio) | `Interactive Web` | Monochrome editorial portfolio with Three.js 3D physics lanyard & IoC architecture ([Live Site](https://dbqui1706.github.io/portfolio/)) |
 
 **Peer-Reviewed Publications & Distinctions**
 - **`[Co-Author]`** *Ensemble Transformer-based System for African Sentiment Analysis* — **SemEval-2023 (ACL)** *(2023)*

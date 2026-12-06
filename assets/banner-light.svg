@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Qui Dang — AI Engineer, Backend, ERP and DevOps">
+  <defs>
+    <pattern id="microGridLight" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1d1d1f" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="60%" stop-color="#fbfbfd" />
+      <stop offset="100%" stop-color="#f3f3f6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer rounded editorial card -->
+  <rect x="1" y="1" width="1198" height="308" rx="18" fill="url(#bgLight)" stroke="#e4e4e7" stroke-width="1.5" />
+  <rect x="1" y="1" width="1198" height="308" rx="18" fill="url(#microGridLight)" />
+
+  <!-- Top metadata bar -->
+  <text x="52" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="-0.03em" fill="#050505">QD.</text>
+  <line x1="96" y1="38" x2="96" y2="58" stroke="#d4d4d8" stroke-width="1" />
+  <circle cx="116" cy="48" r="3.5" fill="#050505" />
+  <text x="129" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.12em" fill="#52525b">AI ENGINEER · ERP &amp; DEVOPS</text>
+
+  <text x="1148" y="52" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="0.06em" fill="#71717a">HO CHI MINH CITY · GMT+7</text>
+  <line x1="52" y1="78" x2="1148" y2="78" stroke="#e4e4e7" stroke-width="1" />
+
+  <!-- Dual-Tone Editorial Headline -->
+  <text x="52" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.04em" fill="#050505">Qui Dang.</text>
+  <text x="52" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.035em" fill="#626262">Building practical AI &amp; backend systems.</text>
+
+  <!-- Right editorial credential badge -->
+  <rect x="860" y="108" width="288" height="106" rx="14" fill="#ffffff" stroke="#e4e4e7" stroke-width="1" />
+  <text x="882" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.14em" fill="#71717a">CURRENTLY</text>
+  <text x="882" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#050505">Full In Vietnam Industrial</text>
+  <text x="882" y="179" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#626262">ERP &amp; AI Digital Transformation</text>
+  <text x="882" y="199" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#050505">SemEval-2023 (ACL) · 10/10 Thesis</text>
+
+  <!-- Bottom 1px hairline spec bar -->
+  <line x1="52" y1="244" x2="1148" y2="244" stroke="#e4e4e7" stroke-width="1" />
+  <text x="52" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#050505">01</text>
+  <text x="76" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#52525b">LLMs, RAG &amp; Open-Source AI</text>
+
+  <text x="352" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#050505">02</text>
+  <text x="376" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#52525b">Backend &amp; ERP (Python · Java · Go)</text>
+
+  <text x="692" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#050505">03</text>
+  <text x="716" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#52525b">DevOps (K8s · Rancher · Coolify)</text>
+
+  <text x="1148" y="276" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#050505">dbqui1706.github.io/portfolio ↗</text>
+</svg>

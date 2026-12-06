@@ -25,10 +25,6 @@
 
 I am an **AI Engineer** and full-stack builder based in **Ho Chi Minh City, Vietnam**, focused on bridging open-source LLM/RAG engineering with resilient backend systems and self-hosted DevOps.
 
-- **Current Role:** Leading multi-hat **ERP & AI Digital Transformation** at **Full In Vietnam Industrial Co., Ltd.** *(Nov 2026 – Present)* — spanning business analysis, requirement discovery, enterprise ERP backends (`Python`, `Java`, `Go`), open-source AI tooling, and self-hosted infrastructure (`Kubernetes`, `Rancher`, `Coolify`).
-- **Previous AI Experience:** **AI Engineer Intern** at **Innotech Vietnam Corporation** — self-hosted local LLMs (`llama.cpp`), built a `Paddle-OCR + Qwen-7B` document extraction pipeline (**85% accuracy**), and shipped a logistics HS Code search API.
-- **Research & Academics:** B.IT graduate from **Nong Lam University** (`GPA 3.31/4.0`), awarded a **perfect 10/10 graduation thesis score** for Multi-Task InstructUIE LoRA, and **co-author published at SemEval-2023 (ACL)**.
-
 ---
 
 ### `02` — Selected Repositories & Research
@@ -45,7 +41,7 @@ I am an **AI Engineer** and full-stack builder based in **Ho Chi Minh City, Viet
 **Peer-Reviewed Publications & Distinctions**
 - **`[Co-Author]`** *Ensemble Transformer-based System for African Sentiment Analysis* — **SemEval-2023 (ACL)** *(2023)*
 - **`[1st Author]`** *Utilizing T5 Model for Aspect-Based Sentiment Analysis in Vietnamese* — **84.04% Aspect F1 / 72.30% Aspect+Polarity F1** on VLSP 2018 *(2024)*
-- **`[10/10 Thesis]`** *Multi-Task InstructUIE with LoRA (LLaMA-3.1)* — surpassed SOTA on **18/31 benchmarks** (+23.14% Event Argument F1) *(2025)*
+- **`[10/10 Thesis]`** *Multi-Task InstructUIE with LoRA* — surpassed SOTA on **18/31 benchmarks** (+23.14% Event Argument F1) *(2025)*
 
 ---
 

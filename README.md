@@ -63,24 +63,17 @@ I am an **AI Engineer** and full-stack builder based in **Ho Chi Minh City, Viet
 ### `04` — GitHub Metrics
 
 <div align="center">
-  <table>
-    <tr>
-      <td width="50%" align="center" valign="top">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-overview-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-overview-light.svg" />
-          <img alt="GitHub Overview and Most Used Languages" src="./assets/metrics-overview-light.svg" width="100%" />
-        </picture>
-      </td>
-      <td width="50%" align="center" valign="top">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-isocalendar-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-isocalendar-light.svg" />
-          <img alt="3D Isometric Contribution Calendar" src="./assets/metrics-isocalendar-light.svg" width="100%" />
-        </picture>
-      </td>
-    </tr>
-  </table>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-overview-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-overview-light.svg" />
+    <img alt="GitHub Overview and Most Used Languages" src="./assets/metrics-overview-light.svg" width="100%" />
+  </picture>
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-isocalendar-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-isocalendar-light.svg" />
+    <img alt="3D Isometric Contribution Calendar" src="./assets/metrics-isocalendar-light.svg" width="100%" />
+  </picture>
 </div>
 
 ---

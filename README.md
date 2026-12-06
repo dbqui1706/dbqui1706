@@ -33,9 +33,6 @@ I am an **AI Engineer** and full-stack builder based in **Ho Chi Minh City, Viet
 | :-: | :--- | :--- | :--- |
 | `01` | [**ViRE-RAG-Benchmark**](https://github.com/dbqui1706/ViRE-RAG-Benchmark) | `AI & RAG` | Modular Vietnamese QA retrieval benchmark across 7+ datasets & 10 strategies (`LangChain`, `ChromaDB`, `MRR`, `NDCG@K`) |
 | `02` | [**multi-agent-FAQ**](https://github.com/dbqui1706/multi-agent-FAQ) | `AI Agents` | Multi-agent orchestration and open-source LLM retrieval workflow (`Python`) |
-| `03` | [**erp-system**](https://github.com/dbqui1706/erp-system) | `Backend & ERP` | Modular enterprise resource planning backend architecture (`Java`, `SQL`) |
-| `04` | [**bitmill**](https://github.com/dbqui1706/bitmill) | `Systems & Go` | High-performance Go backend service and systems engineering (`Golang`) |
-| `05` | [**iberlef26-hisemotions**](https://github.com/dbqui1706/iberlef26-hisemotions) | `NLP Research` | Transformer modeling and emotion/sentiment classification experiments (`Python`, `PyTorch`) |
 
 **Peer-Reviewed Publications & Distinctions**
 - **`[Co-Author]`** *Ensemble Transformer-based System for African Sentiment Analysis* — **SemEval-2023 (ACL)** *(2023)*

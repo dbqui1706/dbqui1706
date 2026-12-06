@@ -60,20 +60,27 @@ I am an **AI Engineer** and full-stack builder based in **Ho Chi Minh City, Viet
 
 ---
 
-### `04` — GitHub Metrics
+### `04` — GitHub Stats
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-overview-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-overview-light.svg" />
-    <img alt="GitHub Overview and Most Used Languages" src="./assets/metrics-overview-light.svg" width="100%" />
-  </picture>
-  <br /><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-isocalendar-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-isocalendar-light.svg" />
-    <img alt="3D Isometric Contribution Calendar" src="./assets/metrics-isocalendar-light.svg" width="100%" />
-  </picture>
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
+          <img alt="Qui Dang's GitHub Stats" src="./assets/github-stats-light.svg" width="100%" />
+        </picture>
+      </td>
+      <td width="50%" align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg" />
+          <img alt="Most Used Languages" src="./assets/top-langs-light.svg" width="100%" />
+        </picture>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---

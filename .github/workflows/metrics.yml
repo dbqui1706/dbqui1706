@@ -1,4 +1,4 @@
-name: Refresh GitHub Metrics
+name: Refresh GitHub Stats
 
 on:
   schedule:
@@ -9,17 +9,17 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/metrics.yml"
-      - "scripts/generate-overview.mjs"
+      - "scripts/generate-stats.mjs"
 
 permissions:
   contents: write
 
 concurrency:
-  group: "github-metrics"
+  group: "github-stats"
   cancel-in-progress: true
 
 jobs:
-  generate-metrics:
+  generate-stats:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -30,92 +30,22 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Generate Overview & Languages SVGs (All Public Repos)
+      # Tip: Add a Personal Access Token named METRICS_TOKEN (scopes: read:user, repo)
+      # in Repository Settings -> Secrets -> Actions to also count private contributions
+      # without exposing private repository names or code.
+      - name: Generate GitHub Stats & Most Used Languages SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
           GITHUB_USERNAME: dbqui1706
-        run: node scripts/generate-overview.mjs
+          GITHUB_DISPLAY_NAME: Qui Dang
+        run: node scripts/generate-stats.mjs
 
-      - name: Commit updated overview metrics
+      - name: Commit updated stats SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/metrics-overview-light.svg assets/metrics-overview-dark.svg
+          git add assets/github-stats-light.svg assets/github-stats-dark.svg assets/top-langs-light.svg assets/top-langs-dark.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore(metrics): refresh public repo overview and languages"
+            git commit -m "chore(stats): refresh GitHub stats and top languages cards"
             git push
           fi
-
-      # Tip: Add a Personal Access Token named METRICS_TOKEN (scopes: read:user, repo)
-      # in Repository Settings -> Secrets -> Actions to also include private contributions
-      # in the 3D Isometric Calendar without exposing private repository names or code.
-      - name: Generate Monochrome 3D Isometric Calendar (Light)
-        uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          committer_token: ${{ github.token }}
-          committer_message: "chore(metrics): update 3D isometric calendar (light)"
-          user: dbqui1706
-          filename: assets/metrics-isocalendar-light.svg
-          template: classic
-          base: ""
-          config_timezone: Asia/Ho_Chi_Minh
-          config_display: large
-          config_padding: 0, 14%
-          config_twemoji: no
-          use_prebuilt_image: yes
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          extras_css: |
-            :root {
-              --color-calendar-graph-day-bg: #e4e4e7 !important;
-              --color-calendar-graph-day-L1-bg: #a1a1aa !important;
-              --color-calendar-graph-day-L2-bg: #71717a !important;
-              --color-calendar-graph-day-L3-bg: #3f3f46 !important;
-              --color-calendar-graph-day-L4-bg: #050505 !important;
-            }
-            svg { background: #fbfbfd; border-radius: 14px; border: 1px solid #e4e4e7; }
-            h1, h2, h3 { color: #050505 !important; }
-            .field, .label { color: #424245 !important; }
-            svg path[fill="#0366d6"], svg path[fill="#58a6ff"] { fill: #050505 !important; }
-            svg [fill="#ebedf0"] { fill: #e4e4e7 !important; }
-            svg [fill="#9be9a8"] { fill: #a1a1aa !important; }
-            svg [fill="#40c463"] { fill: #71717a !important; }
-            svg [fill="#30a14e"] { fill: #3f3f46 !important; }
-            svg [fill="#216e39"] { fill: #050505 !important; }
-
-      - name: Generate Monochrome 3D Isometric Calendar (Dark)
-        uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          committer_token: ${{ github.token }}
-          committer_message: "chore(metrics): update 3D isometric calendar (dark)"
-          user: dbqui1706
-          filename: assets/metrics-isocalendar-dark.svg
-          template: classic
-          base: ""
-          config_timezone: Asia/Ho_Chi_Minh
-          config_display: large
-          config_padding: 0, 14%
-          config_twemoji: no
-          use_prebuilt_image: yes
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          extras_css: |
-            :root {
-              --color-calendar-graph-day-bg: #27272a !important;
-              --color-calendar-graph-day-L1-bg: #52525b !important;
-              --color-calendar-graph-day-L2-bg: #71717a !important;
-              --color-calendar-graph-day-L3-bg: #a1a1aa !important;
-              --color-calendar-graph-day-L4-bg: #f5f5f7 !important;
-            }
-            svg { background: #111216; border-radius: 14px; border: 1px solid #27272a; color: #d2d2d7 !important; }
-            h1, h2, h3 { color: #f5f5f7 !important; }
-            .field, .label { color: #a1a1aa !important; }
-            svg path[fill="#0366d6"], svg path[fill="#58a6ff"] { fill: #f5f5f7 !important; }
-            svg .octicon { fill: #a1a1aa !important; }
-            svg [fill="#ebedf0"] { fill: #27272a !important; }
-            svg [fill="#9be9a8"] { fill: #52525b !important; }
-            svg [fill="#40c463"] { fill: #71717a !important; }
-            svg [fill="#30a14e"] { fill: #a1a1aa !important; }
-            svg [fill="#216e39"] { fill: #f5f5f7 !important; }

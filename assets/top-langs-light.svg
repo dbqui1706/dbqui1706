@@ -22,7 +22,7 @@
   
   <g transform="translate(26, 98)">
     <circle cx="6" cy="-4.5" r="5" fill="#DA5B0B" />
-    <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3f3f46">Jupyter Notebook 61.31%</text>
+    <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3f3f46">Jupyter Notebook 61.29%</text>
   </g>
   <g transform="translate(26, 128)">
     <circle cx="6" cy="-4.5" r="5" fill="#b07219" />
@@ -30,7 +30,7 @@
   </g>
   <g transform="translate(26, 158)">
     <circle cx="6" cy="-4.5" r="5" fill="#f1e05a" />
-    <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3f3f46">JavaScript 10.76%</text>
+    <text x="19" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3f3f46">JavaScript 10.78%</text>
   </g>
   <g transform="translate(254, 98)">
     <circle cx="6" cy="-4.5" r="5" fill="#e34c26" />

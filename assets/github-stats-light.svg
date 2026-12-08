@@ -16,7 +16,7 @@
       <path fill-rule="evenodd" d="M1.643 3.143.427 1.927A.25.25 0 0 0 0 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 0 0 .177-.427L2.715 4.215a6.5 6.5 0 1 1-1.18 4.458.75.75 0 1 0-1.493.154 8.001 8.001 0 1 0 1.6-5.684ZM7.75 4a.75.75 0 0 1 .75.75v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5A.75.75 0 0 1 7.75 4Z" />
     </svg>
     <text x="26" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#3f3f46">Total Commits (last year):</text>
-    <text x="234" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#050505">459</text>
+    <text x="234" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#050505">467</text>
   </g>
   <g transform="translate(26, 114)">
     <svg width="16" height="16" viewBox="0 0 16 16" y="-12" fill="#18181b">
@@ -43,7 +43,7 @@
   <!-- Circular Rank Ring -->
   <g transform="translate(405, 108)">
     <circle cx="0" cy="0" r="40" fill="none" stroke="#e4e4e7" stroke-width="6" />
-    <circle cx="0" cy="0" r="40" fill="none" stroke="#050505" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="180.54" transform="rotate(-90)" />
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#050505" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="180.26" transform="rotate(-90)" />
     <text x="0" y="7" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#050505">B-</text>
   </g>
 </svg>
